@@ -11,6 +11,7 @@ app.use(cors({
     'https://tav-getraenke.de',
     'https://www.tav-getraenke.de',
     'https://tav-shop.de',
+    'https://routenplanung.tav-getraenke.de',
     'http://localhost:3000' // für lokale Tests
   ]
 }));
