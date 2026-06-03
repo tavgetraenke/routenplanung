@@ -5,18 +5,18 @@ const fetch = require('node-fetch');
 const app = express();
 app.use(express.json());
 
-// CORS: nur eigene Domain erlauben (anpassen!)
+// CORS
 app.use(cors({
   origin: [
     'https://tav-getraenke.de',
     'https://www.tav-getraenke.de',
     'https://tav-shop.de',
     'https://routenplanung.tav-getraenke.de',
-    'http://localhost:3000' // für lokale Tests
+    'http://localhost:3000'
   ]
 }));
 
-const MRO_API_TOKEN = process.env.MRO_API_TOKEN; // aus Umgebungsvariable
+const MRO_API_TOKEN = process.env.MRO_API_TOKEN;
 const MRO_BASE = 'https://planner.myrouteonline.com/ws_api/';
 
 // Route starten
